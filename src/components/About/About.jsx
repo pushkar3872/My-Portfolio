@@ -18,7 +18,7 @@ const About = () => {
           </h1>
           {/* Name */}
           <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 leading-tight">
-            Shiv Kumar
+            Pushkar Takale
           </h2>
           {/* Skills Heading with Typing Effect */}
           <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4 text-[#8245ec] leading-tight">
@@ -40,10 +40,9 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a Full-Stack Developer with experience in building scalable web applications. I specialize in the
-            <span className="text-[#8245ec] font-semibold"> MERN Stack</span> and doing Competitive programming by solving many DSA problems on different platforms like{' '}
+            I am Pushkar Takale, a Computer Engineering student at Pune Institute of Computer Technology (PICT), Pune. I am passionate about Competitive Programming, Software Development, Artificial Intelligence, and Full-Stack Web Development. I actively solve problems on{' '}
             <a
-              href="https://codeforces.com/profile/-K_I_R_A-"
+              href="https://codeforces.com/profile/pt_tp_3872"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#8245ec] font-semibold underline hover:text-[#a855f7]"
@@ -52,7 +51,7 @@ const About = () => {
             </a>
             ,{' '}
             <a
-              href="https://leetcode.com/u/K_I_R_A-/"
+              href="https://leetcode.com/u/push_3872/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#8245ec] font-semibold underline hover:text-[#a855f7]"
@@ -61,7 +60,7 @@ const About = () => {
             </a>
             ,{' '}
             <a
-              href="https://www.codechef.com/users/shiv_kumar07"
+              href="https://www.codechef.com/users/push_3872"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#8245ec] font-semibold underline hover:text-[#a855f7]"
@@ -70,18 +69,18 @@ const About = () => {
             </a>{' '}
             and{' '}
             <a
-              href="https://atcoder.jp/users/Shivkumar_07"
+              href="https://www.geeksforgeeks.org/profile/push3872"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#8245ec] font-semibold underline hover:text-[#a855f7]"
             >
-              AtCoder
+              GeeksforGeeks
             </a>
-            .
+            {' '}while building impactful projects using the MERN stack. My goal is to leverage technology to solve real-world problems and continuously improve my technical and problem-solving skills.
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/1yI58CHoXhOts6HzM2hbN8-Xkwin-hfZ1/view?usp=sharing"
+            href="https://drive.google.com/file/d/1ARCUZUE7lIUs-96pbnmjXEryn8goLjHm/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105"
@@ -107,7 +106,7 @@ const About = () => {
           >
             <img
               src={profileImage}
-              alt="Shiv Kumar"
+              alt="Pushkar Takale"
               className="w-full h-full rounded-full object-cover drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
             />
           </Tilt>

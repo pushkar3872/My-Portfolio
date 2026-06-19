@@ -12,10 +12,10 @@ const Contact = () => {
 
     emailjs
       .sendForm(
-        "service_1ew43nv",  // Replace with your EmailJS Service ID
-        "template_60o26ct",  // Replace with your EmailJS Template ID
+        "service_7ikcul7",  // Replace with your EmailJS Service ID
+        "template_ce8wdvh",  // Replace with your EmailJS Template ID
         form.current,
-        "jT9BNWP1OooXmodwl"  // Replace with your EmailJS Public Key
+        "GkTIKKZBxo4ydvwDb"  // Replace with your EmailJS Public Key
       )
       .then(
         () => {
@@ -72,21 +72,21 @@ const Contact = () => {
         <form ref={form} onSubmit={sendEmail} className="mt-4 flex flex-col space-y-4">
           <input
             type="email"
-            name="user_email"
+            name="email"
             placeholder="Your Email"
             required
             className="w-full p-3 rounded-md bg-[#131025] text-white border border-gray-600 focus:outline-none focus:border-purple-500"
           />
           <input
             type="text"
-            name="user_name"
+            name="name"
             placeholder="Your Name"
             required
             className="w-full p-3 rounded-md bg-[#131025] text-white border border-gray-600 focus:outline-none focus:border-purple-500"
           />
           <input
             type="text"
-            name="subject"
+            name="title"
             placeholder="Subject"
             required
             className="w-full p-3 rounded-md bg-[#131025] text-white border border-gray-600 focus:outline-none focus:border-purple-500"

@@ -38,6 +38,7 @@ const App = () => {
     };
   }, []);
 
+
   const toggleMusic = () => {
     const audio = audioRef.current;
     if (!audio) return;
@@ -71,11 +72,10 @@ const App = () => {
         type="button"
         onClick={toggleMusic}
         aria-label={isPlaying ? "Pause music" : "Play music"}
-        className={`fixed top-6 left-6 w-14 h-14 flex items-center justify-center rounded-full shadow-lg text-white cursor-pointer transition-all duration-300 z-[9999] ${
-          isPlaying
+        className={`fixed top-6 left-6 w-14 h-14 flex items-center justify-center rounded-full shadow-lg text-white cursor-pointer transition-all duration-300 z-[9999] ${isPlaying
             ? "bg-purple-600 animate-pulse ring-4 ring-purple-400"
             : "bg-gray-700 hover:bg-purple-500"
-        }`}
+          }`}
       >
         {isPlaying ? <FaPause size={22} /> : <FaPlay size={22} />}
       </button>

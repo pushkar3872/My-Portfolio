@@ -45,9 +45,9 @@ const Navbar = () => {
         {/* Logo */}
         <div className="text-lg font-semibold cursor-pointer">
           <span className="text-[#8245ec]">&lt;</span>
-          <span className="text-white">Shiv</span>
+          <span className="text-white">Pushkar</span>
           <span className="text-[#8245ec]">/</span>
-          <span className="text-white">Kumar</span>
+          <span className="text-white">Takale</span>
           <span className="text-[#8245ec]">&gt;</span>
         </div>
 
@@ -70,7 +70,7 @@ const Navbar = () => {
         {/* Social Icons */}
         <div className="hidden md:flex space-x-4">
           <a
-            href="https://github.com/Shivkumar-7"
+            href="https://github.com/pushkar3872"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-[#8245ec]"
@@ -78,7 +78,7 @@ const Navbar = () => {
             <FaGithub size={24} />
           </a>
           <a
-            href="https://www.linkedin.com/in/shiv-kumar-6ab079263/"
+            href="https://www.linkedin.com/in/pushkar-takale-a78644288/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-[#8245ec]"
@@ -86,7 +86,7 @@ const Navbar = () => {
             <FaLinkedin size={24} />
           </a>
           <a
-            href="https://www.instagram.com/shivthakur_292/"
+            href="https://www.instagram.com/pushkar_3872/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-[#8245ec]"
@@ -129,7 +129,7 @@ const Navbar = () => {
             ))}
             <div className="flex space-x-4">
               <a
-                href="https://github.com/Shivkumar-7"
+                href="https://github.com/pushkar3872"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white"
@@ -137,7 +137,7 @@ const Navbar = () => {
                 <FaGithub size={24} />
               </a>
               <a
-                href="https://www.linkedin.com/in/shiv-kumar-6ab079263/"
+                href="https://www.linkedin.com/in/pushkar-takale-a78644288/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white"
@@ -145,7 +145,7 @@ const Navbar = () => {
                 <FaLinkedin size={24} />
               </a>
               <a
-                href="https://www.instagram.com/shivthakur_292/"
+                href="https://www.instagram.com/pushkar_3872/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white"

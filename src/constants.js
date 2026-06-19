@@ -30,13 +30,12 @@ import leetcodeLogo from './assets/tech_logo/leetcode.png';
 import codechefLogo from './assets/tech_logo/codechef.png';
 
 // Experience Section Logo's
-import ybiLogo from './assets/company_logo/ybi_logo.png';
-import hashedbitLogo from './assets/company_logo/hashedbit_logo.png';
+import gloryLogo from './assets/company_logo/glory_logo.png';
 
 // Education Section Logo's
-import ietLogo from './assets/education_logo/iet_logo.png';
-import svm10Logo from './assets/education_logo/svm10_logo.png';
-import svm12Logo from './assets/education_logo/svm12_logo.png';
+import pictLogo from './assets/education_logo/pict.png';
+import creativeLogo from './assets/education_logo/creative.png';
+import ravishankarLogo from './assets/education_logo/ravishankar.png';
 
 // Project Section Logo's
 import imagesearchLogo from './assets/work_logo/image_search.png';
@@ -46,35 +45,36 @@ import withmeLogo from './assets/work_logo/withme.png';
 
 export const SkillsInfo = [
   {
+    title: 'Programming Languages',
+    skills: [
+      { name: 'C++', logo: cppLogo },
+      { name: 'Java', logo: javaLogo },
+      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'Python', logo: pythonLogo },
+    ],
+  },
+  {
     title: 'Frontend',
     skills: [
       { name: 'HTML', logo: htmlLogo },
       { name: 'CSS', logo: cssLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
-      { name: 'React JS', logo: reactjsLogo },
-      { name: 'Next JS', logo: nextjsLogo },
+      { name: 'React.js', logo: reactjsLogo },
       { name: 'Tailwind CSS', logo: tailwindcssLogo },
-      { name: 'Bootstrap', logo: bootstrapLogo },
+      { name: 'DaisyUI', logo: cssLogo },
     ],
   },
   {
     title: 'Backend',
     skills: [
-      { name: 'Node JS', logo: nodejsLogo },
-      { name: 'Express JS', logo: expressjsLogo },
-      { name: 'MySQL', logo: mysqlLogo },
-      { name: 'MongoDB', logo: mongodbLogo },
-      { name: 'PostgreSQL', logo: postgreLogo },
+      { name: 'Node.js', logo: nodejsLogo },
+      { name: 'Express.js', logo: expressjsLogo },
     ],
   },
   {
-    title: 'Languages',
+    title: 'Database',
     skills: [
-      { name: 'C', logo: cLogo },
-      { name: 'C++', logo: cppLogo },
-      { name: 'Java', logo: javaLogo },
-      { name: 'Python', logo: pythonLogo },
-      { name: 'JavaScript', logo: javascriptLogo },
+      { name: 'MongoDB', logo: mongodbLogo },
+      { name: 'MySQL', logo: mysqlLogo },
     ],
   },
   {
@@ -84,18 +84,16 @@ export const SkillsInfo = [
       { name: 'GitHub', logo: githubLogo },
       { name: 'VS Code', logo: vscodeLogo },
       { name: 'Postman', logo: postmanLogo },
-      { name: 'Compass', logo: mcLogo },
-      { name: 'Vercel', logo: vercelLogo },
-      { name: 'Netlify', logo: netlifyLogo },
-      { name: 'Figma', logo: figmaLogo },
     ],
   },
   {
-    title: 'CP Platforms',
+    title: 'AI/ML',
     skills: [
-      { name: 'Codeforces', logo: codeforcesLogo },
-      { name: 'LeetCode', logo: leetcodeLogo },
-      { name: 'CodeChef', logo: codechefLogo },
+      { name: 'Prompt Engineering', logo: pythonLogo },
+      { name: 'OCR', logo: pythonLogo },
+      { name: 'NLP', logo: pythonLogo },
+      { name: 'Gemini API', logo: javascriptLogo },
+      { name: 'OpenAI API', logo: javascriptLogo },
     ],
   },
 ];
@@ -103,35 +101,16 @@ export const SkillsInfo = [
   export const experiences = [
     {
       id: 0,
-      img: hashedbitLogo,
-      role: "Fullstack Developer",
-      company: "Hashbit Innovation",
-      date: "April 2025 - June 2025",
-      desc: "Developed dynamic and scalable web applications using the MERN stack, handling both frontend and backend development. Collaborated with cross-functional teams to build responsive UI, implement RESTful APIs, and optimize application performance in an agile environment.",
+      img: gloryLogo,
+      role: "Backend Development and Backend Operations",
+      company: "Glory Quick IT Solutions",
+      date: "Present",
+      desc: "Handling Backend Development and Backend Operations.",
       skills: [
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "React JS",
-        "Node JS",
-        "Tailwind CSS",
-        "MongoDb",
-        "Node Js",
-        "Next Js",
-      ],
-    },
-    {
-      id: 1,
-      img: ybiLogo,
-      role: "DSA in Python",
-      company: "YBI Foundation",
-      date: "Aug 2023 - Sept 2023",
-      desc: "Learned Python in DSA and made project on machine learning technology and enhance skill in python using it in machine learning projects.",
-      skills: [
-        "Python",
-        "Kaggle",
-        "Numpy",
-        "Machine Learning",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Backend Operations",
       ],
     },
   ];
@@ -139,29 +118,29 @@ export const SkillsInfo = [
   export const education = [
     {
       id: 0,
-      img: ietLogo,
-      degree: "IET LUCKNOW",
-      date: "Nov 2022 - May 2026 ",
-      grade: "8 CGPA",
-      desc: "I am currently in Final Year in B.TECH in Electronics and Communication Engineering from Institue of Engineering and Technology, LUCKNOW. ",
+      img: pictLogo,
+      degree: "Pune Institute of Computer Technology (PICT), Pune",
+      date: "2023 - 2027 ",
+      grade: "9.62 CGPA",
+      desc: "I am currently pursuing Bachelor of Engineering in Computer Engineering from Pune Institute of Computer Technology (PICT), Pune.",
     },
     {
       id: 1,
-      img: svm10Logo,
-      school: "SVM Sr. Sec. School, Aligarh",
-      date: "Apr 2020 - March 2021",
-      grade: "82%",
-      desc:"I completed my class 12 education from Saraswati Vidya Mandir Sr. Sec. School, Aligarh, under the CBSE board, where I studied Physics, Chemistry, and Mathematics (PCM)",
-      degree: "CBSE(XII) - PCM",
+      img: creativeLogo,
+      school: "Creative International & Junior College, Baramati",
+      date: "2021 - 2023",
+      grade: "81%",
+      desc:"I completed my class 12 education.",
+      degree: "Class XII",
     },
     {
       id: 2,
-      img: svm12Logo,
-      school: "SVM Sr. Sec. School, Aligarh",
-      date: "Apr 2018 - March 2019",
-      grade: "92.7%",
-      desc: "I completed my class 10 education from Saraswati Vidya Mandir Sr. Sec. School, Aligarh, under the CBSE board, where I studied Science with Computer.",      
-      degree: "CBSE(X) - Science with Information Technology",
+      img: ravishankarLogo,
+      school: "Shri Ravishankar Vidyamandir, Karjat",
+      date: "2019 - 2021",
+      grade: "97.80%",
+      desc: "I completed my class 10 education.",      
+      degree: "Class X",
     },
   ];
   
@@ -169,42 +148,32 @@ export const SkillsInfo = [
 export const projects = [
   {
     id: 0,
-    title: "WithMe_OR_NOT",
+    title: "Senior-Junior Connect Platform",
     description:
-      "A MERN stack social matchmaking app where users can sign up, log in, view and update profiles, send/accept friend requests, and explore other users. Fully responsive and hosted on Vercel.",
-    image: withmeLogo, // 🆕 Logo for WithMe_OR_NOT
-    tags: ["MERN", "React JS", "Node JS", "Express", "MongoDB", "Tailwind CSS"],
-    github: "https://github.com/Shivkumar-7/WithMe_OR_NOT",
-    webapp: "https://withme-or-not-chi.vercel.app/login",
+      "A MERN-stack platform that connects seniors, juniors, classmates, and alumni through real-time communication and networking features.",
+    image: withmeLogo,
+    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "Socket.io", "Tailwind CSS"],
+    github: "https://github.com/pushkar3872",
+    webapp: "#",
   },
   {
     id: 1,
-    title: "Code Deck",
+    title: "Willify Healthcare System",
     description:
-      "Developed a responsive online code editor supporting multiple programming languages. Features include multi-theme support, Judge0 integration for code execution, and saving code locally.",
+      "A healthcare platform connecting doctors and patients with appointment scheduling, medical history tracking, authentication, and role-based access.",
     image: codedeckLogo,
-    tags: ["React JS", "CodeMirror", "Judge0", "API", "Javascript"],
-    github: "https://github.com/Shivkumar-7/Code_Deck",
-    webapp: "https://codedeck-rouge.vercel.app/",
+    tags: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT", "Cloudinary", "Zustand"],
+    github: "https://github.com/pushkar3872",
+    webapp: "#",
   },
   {
     id: 2,
-    title: "Image Background Remover",
+    title: "Agricultural Information System",
     description:
-      "An efficient background removal app built with React.js and API integration. Users can upload any image, remove the background, and download the transparent version for further use.",
+      "A web platform providing season-wise crop guidance, irrigation recommendations, and soil pH information for farmers.",
     image: removebgLogo,
-    tags: ["React JS", "API", "Image Processing", "HTML", "CSS", "Javascript"],
-    github: "https://github.com/Shivkumar-7/Image-Background-Remover",
-    webapp: "https://image-background-remover-navy.vercel.app/",
-  },
-  {
-   id: 3,
-    title: "Image Search App",
-    description:
-      "A React.js-based image search application that allows users to search and download high-quality images from the web. Built using external APIs to ensure a vast library of results for various queries.",
-    image: imagesearchLogo,
-    tags: ["React JS", "API", "Search Feature", "CSS", "Javascript"],
-    github: "https://github.com/codingmastr/Image-Search-App",
-    webapp: "https://imagsearch.netlify.app/",
+    tags: ["HTML", "CSS", "JavaScript"],
+    github: "https://github.com/pushkar3872",
+    webapp: "#",
   },
 ];
