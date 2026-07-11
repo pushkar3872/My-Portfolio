@@ -1,5 +1,6 @@
 import React from "react";
-import { FaFacebook, FaTwitter, FaLinkedin, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaLinkedin, FaGithub } from "react-icons/fa";
+import { SiLeetcode, SiCodeforces, SiCodechef, SiGeeksforgeeks, SiMedium } from "react-icons/si";
 
 const Footer = () => {
   // Smooth scroll function
@@ -36,12 +37,15 @@ const Footer = () => {
         </nav>
 
         {/* Social Media Icons - Responsive */}
-        <div className="flex flex-wrap justify-center space-x-4 mt-6">
+        <div className="flex flex-wrap justify-center gap-4 mt-6">
           {[
             { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/pushkar-takale-a78644288/" },
-            { icon: <FaInstagram />, link: "https://www.instagram.com/pushkar_3872/" },
-            { icon: <FaYoutube />, link: "https://www.youtube.com/@push_3872" },
-            
+            { icon: <FaGithub />, link: "https://github.com/pushkar3872" },
+            { icon: <SiLeetcode />, link: "https://leetcode.com/u/push_3872/" },
+            { icon: <SiCodeforces />, link: "https://codeforces.com/profile/pt_tp_3872" },
+            { icon: <SiCodechef />, link: "https://www.codechef.com/users/push_3872" },
+            { icon: <SiGeeksforgeeks />, link: "https://www.geeksforgeeks.org/profile/push3872" },
+            { icon: <SiMedium />, link: "https://medium.com/@taklepushkar3872" },
           ].map((item, index) => (
             <a
               key={index}

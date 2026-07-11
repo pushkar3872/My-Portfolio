@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { FiMenu, FiX } from "react-icons/fi";
-import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SiLeetcode, SiCodeforces, SiCodechef, SiGeeksforgeeks, SiMedium } from "react-icons/si";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -86,12 +87,44 @@ const Navbar = () => {
             <FaLinkedin size={24} />
           </a>
           <a
-            href="https://www.instagram.com/pushkar_3872/"
+            href="https://leetcode.com/u/push_3872/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-gray-300 hover:text-[#8245ec]"
           >
-            <FaInstagram size={24} />
+            <SiLeetcode size={24} />
+          </a>
+          <a
+            href="https://codeforces.com/profile/pt_tp_3872"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-[#8245ec]"
+          >
+            <SiCodeforces size={24} />
+          </a>
+          <a
+            href="https://www.codechef.com/users/push_3872"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-[#8245ec]"
+          >
+            <SiCodechef size={24} />
+          </a>
+          <a
+            href="https://www.geeksforgeeks.org/profile/push3872"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-[#8245ec]"
+          >
+            <SiGeeksforgeeks size={24} />
+          </a>
+          <a
+            href="https://medium.com/@taklepushkar3872"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-gray-300 hover:text-[#8245ec]"
+          >
+            <SiMedium size={24} />
           </a>
         </div>
 
@@ -127,7 +160,7 @@ const Navbar = () => {
                 </button>
               </li>
             ))}
-            <div className="flex space-x-4">
+            <div className="flex flex-wrap justify-center gap-4 mt-4">
               <a
                 href="https://github.com/pushkar3872"
                 target="_blank"
@@ -145,12 +178,44 @@ const Navbar = () => {
                 <FaLinkedin size={24} />
               </a>
               <a
-                href="https://www.instagram.com/pushkar_3872/"
+                href="https://leetcode.com/u/push_3872/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-300 hover:text-white"
               >
-                <FaInstagram size={24} />
+                <SiLeetcode size={24} />
+              </a>
+              <a
+                href="https://codeforces.com/profile/pt_tp_3872"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-white"
+              >
+                <SiCodeforces size={24} />
+              </a>
+              <a
+                href="https://www.codechef.com/users/push_3872"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-white"
+              >
+                <SiCodechef size={24} />
+              </a>
+              <a
+                href="https://www.geeksforgeeks.org/profile/push3872"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-white"
+              >
+                <SiGeeksforgeeks size={24} />
+              </a>
+              <a
+                href="https://medium.com/@taklepushkar3872"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-300 hover:text-white"
+              >
+                <SiMedium size={24} />
               </a>
             </div>
           </ul>

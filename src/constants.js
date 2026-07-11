@@ -122,7 +122,7 @@ export const SkillsInfo = [
       degree: "Pune Institute of Computer Technology (PICT), Pune",
       date: "2023 - 2027 ",
       grade: "9.62 CGPA",
-      desc: "I am currently pursuing Bachelor of Engineering in Computer Engineering from Pune Institute of Computer Technology (PICT), Pune.",
+      desc: "I am currently pursuing Bachelor of Engineering in Computer Engineering from Pune Institute of Computer Technology (PICT), Pune. Secured 99.50%ile in MHT-CET and 97.15%ile in JEE Mains.",
     },
     {
       id: 1,
@@ -148,6 +148,16 @@ export const SkillsInfo = [
 export const projects = [
   {
     id: 0,
+    title: "Civic Connect",
+    description:
+      "A robust, full-stack application built on a microservices architecture and containerized with Docker, designed for scalability and high performance.",
+    image: codedeckLogo,
+    tags: ["Microservices", "Docker", "Node.js", "React.js", "Express.js", "MongoDB"],
+    github: "https://github.com/pushkar3872",
+    webapp: "#",
+  },
+  {
+    id: 1,
     title: "Senior-Junior Connect Platform",
     description:
       "A MERN-stack platform that connects seniors, juniors, classmates, and alumni through real-time communication and networking features.",
@@ -157,7 +167,7 @@ export const projects = [
     webapp: "#",
   },
   {
-    id: 1,
+    id: 2,
     title: "Willify Healthcare System",
     description:
       "A healthcare platform connecting doctors and patients with appointment scheduling, medical history tracking, authentication, and role-based access.",
@@ -167,7 +177,7 @@ export const projects = [
     webapp: "#",
   },
   {
-    id: 2,
+    id: 3,
     title: "Agricultural Information System",
     description:
       "A web platform providing season-wise crop guidance, irrigation recommendations, and soil pH information for farmers.",
